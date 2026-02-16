@@ -9,6 +9,9 @@ const _jetbrainsMono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-je
 export const metadata: Metadata = {
   title: 'Portfolio | Semi Senior Full Stack Developer',
   description: 'Semi Senior Full Stack Developer especializado en backend con PHP, Laravel y CakePHP. Experiencia en migracion de sistemas legacy, microservicios y Docker.',
+  icons: {
+    icon: '/favicon.ico',
+  },
 }
 
 export default function RootLayout({
